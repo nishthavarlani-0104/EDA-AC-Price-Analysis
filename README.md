@@ -54,6 +54,23 @@ EDA AC PRICES/
 
 ---
 
+# 📊 Air Conditioner Price Analysis (EDA)
+
+## 🔥 Heatmap
+![Heatmap](Images/Heatmap.png)
+
+## 🏷️ Brand-wise Price Analysis
+![Brand Analysis](Images/Finalprice_brand.png)
+
+## ❄️ Inverter AC Analysis
+![Inverter Analysis](Images/finalprice_inverter.png)
+
+## ⭐ Star Rating Analysis
+![Star Rating](Images/finalprice_star.png)
+
+## 📦 Ton-wise Price Analysis
+![Ton Analysis](Images/finalprice_ton.png)
+
 ## 👩‍💻 Author
 
 **Nishtha Varlani**
